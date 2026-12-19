@@ -1,5 +1,5 @@
 /* v8 ignore file -- @preserve */
-import "@testing-library/jest-dom";
+import "@testing-library/jest-dom/vitest";
 
 import * as matchers from "@testing-library/jest-dom/matchers";
 import { setupServer } from "msw/node";
@@ -12,7 +12,7 @@ expect.extend(matchers);
 export const server = setupServer(...handlers);
 
 beforeAll(() => {
-	server.listen({ onUnhandledRequest: "error" });
+	server.listen({ onUnhandledFrame: "error" });
 	// // Uncomment to allow debugging more easily
 	// server.events.on('request:start', ({ request }) => {
 	//     console.log('➡️', request.method, request.url)

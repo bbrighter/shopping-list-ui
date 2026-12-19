@@ -1,5 +1,5 @@
 import { createStore } from "jotai";
-import type { Store } from "jotai/vanilla/store";
+import type { Store } from "jotai/vanilla";
 import { HttpResponse, http } from "msw";
 import { beforeEach, describe, expect, it } from "vitest";
 
